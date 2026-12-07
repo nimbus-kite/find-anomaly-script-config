@@ -1,0 +1,7 @@
+{
+  "package": "find-anomaly-script-config",
+  "target": "Find The Anomaly",
+  "version": "v3.7.5",
+  "arch": "x86_64",
+  "salt": "a840da"
+}
