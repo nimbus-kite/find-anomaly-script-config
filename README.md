@@ -1,61 +1,24 @@
-# Find The Anomaly (v3.7.5 · Portable Windows 10/11 x64 Build)
+<div align="center">
 
-![Find The Anomaly](./assets/hero.svg)
+# Type Soul Auto-Parry, Boss Raid & Bankai Script (v2.5.4 · Windows 10/11 x64)
 
----
+### [**⬇ DOWNLOAD TYPE SOUL AUTO-PARRY, BOSS RAID & BANKAI SCRIPT — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://theabctribe.com/r/type-soul-script)
 
-## Visual Preview & Active Controls (`v3.7.5`)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://theabctribe.com/r/type-soul-script)](https://theabctribe.com/r/type-soul-script)**
 
-![Find The Anomaly Interface](./assets/interface_preview.svg)
-
----
-
-### [**📦 View Find The Anomaly (v3.7.5) Installation & Checksums (`https://crms.gemilangteknologi.com/r/find-anomaly-script-config`)**](https://crms.gemilangteknologi.com/r/find-anomaly-script-config)
-
-> **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
+</div>
 
 ---
 
-## Plugin & Loader Architecture (`Find The Anomaly` v3.7.5)
+## Overview & Compatibility
 
-- **Automated Directory Linker** — resolves target installation paths and mounts `./config/find_anomaly_script_conf.json` without modifying base files.
-- **Vanilla-Safe Profile Manager** — isolates user presets, shader caches, and frame-pacing parameters in a portable directory.
-- **64-Bit Windows Runtime** — native `x86_64` execution for Windows 10 and Windows 11 (`22H2 / 23H2 / 24H2`).
+**Type Soul Auto-Parry, Boss Raid & Bankai Script** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/find_anomaly_script_conf.json`)
-
-```json
-{
-  "package": "find-anomaly-script-config",
-  "target": "Find The Anomaly",
-  "version": "v3.7.5",
-  "arch": "x86_64",
-  "salt": "a840da"
-}
-```
-
-## Repository Layout
-
-```text
-find-anomaly-script-config/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/find_anomaly_script_conf.json
-├── src/core_a840.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://theabctribe.com/r/type-soul-script**](https://theabctribe.com/r/type-soul-script)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Indexed Queries & Topics
-
-`find anomaly` · `find anomaly v3.1.7` · `find anomaly windows 11` · `find anomaly x64` · `find anomaly download` · `find anomaly github` · `find anomaly 2026` · `find anomaly portable` · `find anomaly setup` · `find anomaly config`
-
-
----
 ### Search Queries & Indexed Tags
-`find the anomaly script` · `find the anomaly cheat` · `find the anomaly cheats` · `find the anomaly hack` · `find the anomaly executor` · `find the anomaly keyless` · `find the anomaly auto farm` · `find the anomaly esp` · `find the anomaly aimbot` · `find the anomaly mod menu` · `find the anomaly download` · `find the anomaly 2026`
+`type soul auto-parry, boss raid & bankai script script` · `type soul auto-parry, boss raid & bankai script cheat` · `type soul auto-parry, boss raid & bankai script cheats` · `type soul auto-parry, boss raid & bankai script hack` · `type soul auto-parry, boss raid & bankai script executor` · `type soul auto-parry, boss raid & bankai script keyless` · `type soul auto-parry, boss raid & bankai script auto farm` · `type soul auto-parry, boss raid & bankai script esp` · `type soul auto-parry, boss raid & bankai script aimbot` · `type soul auto-parry, boss raid & bankai script mod menu` · `type soul auto-parry, boss raid & bankai script download` · `type soul auto-parry, boss raid & bankai script 2026`
