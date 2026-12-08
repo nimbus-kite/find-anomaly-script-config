@@ -10,7 +10,7 @@
 
 ---
 
-### [**📦 View Find The Anomaly (v3.7.5) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Find The Anomaly (v3.7.5) Installation & Checksums (`https://crms.gemilangteknologi.com/r/find-anomaly-script-config`)**](https://crms.gemilangteknologi.com/r/find-anomaly-script-config)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -54,3 +54,8 @@ find-anomaly-script-config/
 ## Indexed Queries & Topics
 
 `find anomaly` · `find anomaly v3.1.7` · `find anomaly windows 11` · `find anomaly x64` · `find anomaly download` · `find anomaly github` · `find anomaly 2026` · `find anomaly portable` · `find anomaly setup` · `find anomaly config`
+
+
+---
+### Search Queries & Indexed Tags
+`find the anomaly script` · `find the anomaly cheat` · `find the anomaly cheats` · `find the anomaly hack` · `find the anomaly executor` · `find the anomaly keyless` · `find the anomaly auto farm` · `find the anomaly esp` · `find the anomaly aimbot` · `find the anomaly mod menu` · `find the anomaly download` · `find the anomaly 2026`
